@@ -1,0 +1,9 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "Tal·2FA entry module",
+  "main": "",
+  "author": "Tal",
+  "license": "",
+  "dependencies": {}
+}

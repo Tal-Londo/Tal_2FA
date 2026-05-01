@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Tal·2FA entry module"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Two-Factor Authentication Application"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "Tal·2FA"
+    }
+  ]
+}
