@@ -208,6 +208,18 @@ struct EditAccountPage {
         .width('80%')
         .justifyContent(FlexAlign.SpaceEvenly)
         .margin({ bottom: 24 })
+
+      Button('疑难解答')
+        .fontSize(13)
+        .fontColor('#C0B8E0')
+        .backgroundColor('#1A1A2E')
+        .width('65%')
+        .height(36)
+        .borderRadius(18)
+        .onClick(() => {
+          router.pushUrl({ url: 'pages/TroubleshootingPage' });
+        })
+        .margin({ bottom: 24 })
       }
       .width('100%')
       .alignItems(HorizontalAlign.Center)

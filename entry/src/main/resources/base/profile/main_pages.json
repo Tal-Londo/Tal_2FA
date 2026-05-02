@@ -5,6 +5,7 @@
     "pages/Index",
     "pages/AcknowledgmentsPage",
     "pages/EditAccountPage",
-    "pages/QrcodePage"
+    "pages/QrcodePage",
+    "pages/TroubleshootingPage"
   ]
 }

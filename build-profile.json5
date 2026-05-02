@@ -1,5 +1,20 @@
 {
   "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "storeFile": "D:/SUPER PROJECT/Tal 2FA/csr/key.p12",
+          "storePassword": "0000001C99B6BDEB27E26D3FCF4B8313001405ABF9A15DF48FC33AD5C8EF2C85D8F0971AD9A3DAF89B1B0E99",
+          "keyAlias": "Key",
+          "keyPassword": "0000001CF1E4DD64994539ED287CD230674EBD45A8C173EF9CA4A0F088086AA1DC767FCACB22039BD13509BB",
+          "signAlg": "SHA256withECDSA",
+          "profile": "D:/SUPER PROJECT/Tal 2FA/csr/profileRelease.p7b",
+          "certpath": "D:/SUPER PROJECT/Tal 2FA/csr/csr.cer"
+        }
+      }
+    ],
     "products": [
       {
         "name": "default",
@@ -17,12 +32,28 @@
     ],
     "buildModeSet": [
       {
-        "name": "debug",
+        "name": "debug"
       },
       {
         "name": "release"
       }
-    ]
+    ],
+    "signingConfigs": [
+	 {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "storeFile": "D:/SUPER PROJECT/Tal 2FA/csr/key.p12",
+          "storePassword": "0000001C99B6BDEB27E26D3FCF4B8313001405ABF9A15DF48FC33AD5C8EF2C85D8F0971AD9A3DAF89B1B0E99",
+          "keyAlias": "Key",
+          "keyPassword": "0000001CF1E4DD64994539ED287CD230674EBD45A8C173EF9CA4A0F088086AA1DC767FCACB22039BD13509BB",
+          "signAlg": "SHA256withECDSA",
+          "profile": "D:/SUPER PROJECT/Tal 2FA/csr/profileRelease.p7b",
+          "certpath": "D:/SUPER PROJECT/Tal 2FA/csr/csr.cer"
+        }
+      }
+    
+	]
   },
   "modules": [
     {

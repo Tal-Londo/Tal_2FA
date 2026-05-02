@@ -147,16 +147,17 @@ export struct ViewPage {
           .backgroundColor('#1A1A1A')
         }, (item: AccountDisplay, index: number) => this.version.toString() + '_' + index.toString())
 
-        ArcListItem() {
-          Text('请前往 管理 界面编辑账户')
-            .fontSize(11)
-            .fontColor('#666666')
-            .width('100%')
-            .textAlign(TextAlign.Center)
-            .padding({ top: 12, bottom: 12 })
+        if (this.displays.length === 0) {
+          ArcListItem() {
+            Text('请前往 管理 界面编辑账户')
+              .fontSize(11)
+              .fontColor('#666666')
+              .width('100%')
+              .textAlign(TextAlign.Center)
+              .padding({ top: 12, bottom: 12 })
+          }
+          .width('82%')
         }
-        .width('82%')
-        .autoScale(false)
       }
       .width('100%')
       .height(0)

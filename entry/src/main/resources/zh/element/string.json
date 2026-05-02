@@ -11,6 +11,66 @@
     {
       "name": "EntryAbility_label",
       "value": "Tal·2FA"
+    },
+    {
+      "name": "pasteboard_reason",
+      "value": "用于从剪切板导入2FA账户数据"
+    },
+    {
+      "name": "export_data_label",
+      "value": "导出应用数据到剪切板"
+    },
+    {
+      "name": "import_data_label",
+      "value": "从剪切板导入应用数据(覆盖)"
+    },
+    {
+      "name": "export_success_title",
+      "value": "导出成功"
+    },
+    {
+      "name": "export_success_message",
+      "value": "已导出 %d 个账户到剪切板"
+    },
+    {
+      "name": "export_empty_title",
+      "value": "无数据可导出"
+    },
+    {
+      "name": "export_empty_message",
+      "value": "没有账户数据可导出"
+    },
+    {
+      "name": "import_confirm_title",
+      "value": "确认导入"
+    },
+    {
+      "name": "import_confirm_message",
+      "value": "在剪切板中找到 %d 个账户。导入将覆盖所有现有数据，确定继续？"
+    },
+    {
+      "name": "import_success_title",
+      "value": "导入成功"
+    },
+    {
+      "name": "import_success_message",
+      "value": "已导入 %d 个账户"
+    },
+    {
+      "name": "import_fail_title",
+      "value": "导入失败"
+    },
+    {
+      "name": "import_fail_message",
+      "value": "剪切板中未找到有效的2FA数据"
+    },
+    {
+      "name": "import_empty_title",
+      "value": "剪切板为空"
+    },
+    {
+      "name": "import_empty_message",
+      "value": "剪切板中无文本数据"
     }
   ]
 }
