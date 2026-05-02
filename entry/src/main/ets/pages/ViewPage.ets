@@ -140,9 +140,9 @@ export struct ViewPage {
             }
             .width('100%')
             .alignItems(HorizontalAlign.Center)
-            .padding({ top: 12, bottom: 12 })
+            .padding({ left: 8, right: 8, top: 12, bottom: 12 })
           }
-          .width('82%')
+          .width('86%')
           .borderRadius(12)
           .backgroundColor('#1A1A1A')
         }, (item: AccountDisplay, index: number) => this.version.toString() + '_' + index.toString())

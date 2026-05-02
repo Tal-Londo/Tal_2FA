@@ -4,6 +4,7 @@
     "pages/AgreementPage",
     "pages/Index",
     "pages/AcknowledgmentsPage",
-    "pages/EditAccountPage"
+    "pages/EditAccountPage",
+    "pages/QrcodePage"
   ]
 }

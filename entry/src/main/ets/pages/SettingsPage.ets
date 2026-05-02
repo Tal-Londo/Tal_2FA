@@ -20,14 +20,135 @@ export struct SettingsPage {
   build() {
     ArcList() {
       ArcListItem() {
-        Row() {
-          Text('设置')
+        Column() {
+          Image($r('app.media.startIcon'))
+            .width(72)
+            .height(72)
+            .objectFit(ImageFit.Contain)
+          Text('Tal·2FA')
             .fontSize(18)
             .fontWeight(FontWeight.Bold)
             .fontColor(Color.White)
+            .margin({ top: 8 })
+        }
+        .width('100%')
+        .alignItems(HorizontalAlign.Center)
+        .padding({ top: 16, bottom: 12 })
+      }
+      .width('82%')
+
+      ArcListItem() {
+        Column() {
+          Text('开源地址')
+            .fontSize(13)
+            .fontWeight(FontWeight.Bold)
+            .fontColor(Color.White)
+          Text('https://github.com/Tal-Londo/Tal_2FA')
+            .fontSize(10)
+            .fontColor('#4DA6FF')
+            .margin({ top: 2 })
+          Text('欢迎点 Star ⭐')
+            .fontSize(10)
+            .fontColor('#CCCCCC')
+            .margin({ top: 2 })
+        }
+        .width('100%')
+        .alignItems(HorizontalAlign.Center)
+        .padding({ top: 10, bottom: 10 })
+      }
+      .width('82%')
+
+      ArcListItem() {
+        Column() {
+          Text('本应用属于[织月计划]系列应用')
+            .fontSize(12)
+            .fontColor(Color.White)
+          Text('https://zhiyue.qiumingsanyu.top/')
+            .fontSize(10)
+            .fontColor('#4DA6FF')
+            .margin({ top: 2 })
+          Row() {
+            Text('官方QQ群：1087366295')
+              .fontSize(10)
+              .fontColor('#4DA6FF')
+            SymbolGlyph($r('sys.symbol.chevron_forward'))
+              .fontSize(10)
+              .fontColor(['#4DA6FF'])
+          }
+          .margin({ top: 2 })
+          .onClick(() => {
+            router.pushUrl({ url: 'pages/QrcodePage', params: { imageKey: 'zhiyue' } });
+          })
+        }
+        .width('100%')
+        .alignItems(HorizontalAlign.Center)
+        .padding({ top: 10, bottom: 10 })
+      }
+      .width('82%')
+
+      ArcListItem() {
+        Column() {
+          Text('本应用包含在[塔尔隆德]计划')
+            .fontSize(12)
+            .fontColor(Color.White)
+          Text('https://github.com/Tal-Londo')
+            .fontSize(10)
+            .fontColor('#4DA6FF')
+            .margin({ top: 2 })
+          Text('想要加入Tal-Londo，共同打造鸿蒙应用？进入QQ群细聊！')
+            .fontSize(10)
+            .fontColor('#CCCCCC')
+            .margin({ top: 2 })
+          Row() {
+            Text('官方QQ群：584898226')
+              .fontSize(10)
+              .fontColor('#4DA6FF')
+            SymbolGlyph($r('sys.symbol.chevron_forward'))
+              .fontSize(10)
+              .fontColor(['#4DA6FF'])
+          }
+          .margin({ top: 2 })
+          .onClick(() => {
+            router.pushUrl({ url: 'pages/QrcodePage', params: { imageKey: 'tal' } });
+          })
+        }
+        .width('100%')
+        .alignItems(HorizontalAlign.Center)
+        .padding({ top: 10, bottom: 10 })
+      }
+      .width('82%')
+
+      ArcListItem() {
+        Column() {
+          Text('特坑工作室，一切只为坑！')
+            .fontSize(12)
+            .fontColor(Color.White)
+          Text('欢迎使用TK Studio用爱开发的软件~')
+            .fontSize(10)
+            .fontColor('#CCCCCC')
+            .margin({ top: 4 })
+        }
+        .width('100%')
+        .alignItems(HorizontalAlign.Center)
+        .padding({ top: 10, bottom: 10 })
+      }
+      .width('82%')
+
+      ArcListItem() {
+        Row() {
+          Text('赞助作者')
+            .fontSize(14)
+            .fontColor('#FFB347')
+          SymbolGlyph($r('sys.symbol.chevron_forward'))
+            .fontSize(14)
+            .fontColor(['#FFB347'])
         }
         .width('100%')
         .justifyContent(FlexAlign.Center)
+        .padding({ top: 14, bottom: 14 })
+        .onClick(() => {
+          router.pushUrl({ url: 'pages/QrcodePage', params: { imageKey: 'sponsor' } });
+        })
       }
       .width('82%')
 
